@@ -1,5 +1,11 @@
 # Aggregate & Chart
 
+# If someone who had never seen this dataset before looked at them for 10 seconds, they could definitely find the key finding. 
+# Chart 1: South generated the highest total revenue at $596,255.96 which is above the average revenue by approximately 28.29%. 
+# Chart 2: December had the highest monthly revenue at $112,847.60, which is 26.48% above the average monthly revenue.
+# Chart 3: THe median order size is $144.0 while the mean order size $409.2
+# The part that felt difficult was transferring the cleaned_sales.csv from lab 14 to lab 15. For some reason I had a really hard time with that. 
+
 import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
